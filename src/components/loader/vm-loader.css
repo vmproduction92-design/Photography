@@ -1,0 +1,5 @@
+.vm-loader { position:fixed; z-index:10000; inset:0; display:flex; align-items:center; justify-content:center; background:#fff; }
+.vm-loader__logo { display:inline-block; width:clamp(160px, 18vw, 260px); line-height:0; flex:none; }
+.vm-loader__logo svg { display:block; width:100%; height:auto; }
+.loading-indicator .vm-loader__logo { width:28px; }
+.loading-indicator--compact .vm-loader__logo { width:22px; }

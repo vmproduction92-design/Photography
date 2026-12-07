@@ -1,0 +1,5 @@
+.admin-mode-toggle { display:inline-flex; gap:2px; padding:3px; border:1px solid rgba(241,238,231,.62); color:inherit; background:transparent; font:inherit; letter-spacing:inherit; text-transform:inherit; cursor:pointer; }
+.admin-mode-toggle span { padding:6px 8px; }
+.admin-mode-toggle .is-active { color:#292824; background:#f1eee7; }
+.admin-mode-toggle:focus-visible { outline:2px solid #f1eee7; outline-offset:3px; }
+@media(max-width:700px) { .site-nav .admin-mode-toggle { font-size:10px; } }

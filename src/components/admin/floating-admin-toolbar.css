@@ -1,0 +1,15 @@
+.floating-admin-toolbar { position:fixed; z-index:1000; top:0; left:0; display:flex; align-items:center; gap:8px; max-width:calc(100vw - 16px); padding:8px; color:#292824; background:#f1eee7; border:1px solid #d4cfc5; box-shadow:0 8px 28px #29282424; font:12px var(--font-gotham),sans-serif; transition:transform .2s ease, box-shadow .2s ease; }
+.floating-admin-toolbar.is-dragging { transition:none; box-shadow:0 12px 32px #29282438; }
+.floating-admin-toolbar__content { min-width:0; }
+.floating-admin-toolbar__content,.floating-admin-toolbar__expand { animation:dock-appear .16s ease both; }
+.floating-admin-toolbar__drag,.floating-admin-toolbar__collapse,.floating-admin-toolbar__expand { flex:none; min-width:34px; min-height:38px; padding:6px; color:inherit; background:transparent; border:0; font:inherit; cursor:pointer; }
+.floating-admin-toolbar__drag { font-size:19px; cursor:grab; touch-action:none; user-select:none; }
+.is-dragging .floating-admin-toolbar__drag { cursor:grabbing; }
+.floating-admin-toolbar__collapse { font-size:22px; }
+.floating-admin-toolbar__expand { display:flex; align-items:center; gap:0; font-weight:500; }
+.floating-admin-toolbar__hint { max-width:0; overflow:hidden; white-space:nowrap; opacity:0; transition:max-width .2s ease, opacity .2s ease, margin .2s ease; }
+@media(hover:hover) { .floating-admin-toolbar.is-collapsed:hover .floating-admin-toolbar__hint { max-width:100px; margin-left:8px; opacity:1; } }
+.floating-admin-toolbar :focus-visible { outline:2px solid #292824; outline-offset:2px; }
+@media(max-width:700px) { .floating-admin-toolbar { width:max-content; max-width:calc(100vw - 16px); }.floating-admin-toolbar__content { max-width:calc(100vw - 120px); }.floating-admin-toolbar__drag,.floating-admin-toolbar__collapse,.floating-admin-toolbar__expand { min-width:40px; min-height:44px; } }
+@keyframes dock-appear { from { opacity:0; } to { opacity:1; } }
+@media(prefers-reduced-motion:reduce) { .floating-admin-toolbar,.floating-admin-toolbar__hint { transition:none; }.floating-admin-toolbar__content,.floating-admin-toolbar__expand { animation:none; } }

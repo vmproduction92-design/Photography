@@ -1,0 +1,33 @@
+body,
+button,
+input,
+select,
+textarea,
+.hero h1,
+.selected-work h2,
+.feature-zoom h2,
+.services h2,
+.about h2,
+.films h2,
+.contact h2,
+.services li strong,
+.booking-form-title,
+.booking-success-title,
+.work-caption__title,
+.gallery-interlude h3,
+.interactive-services__intro h2,
+.interactive-services__caption h3,
+.service-detail,
+.service-detail__close {
+  font-family: var(--font-gotham), Arial, sans-serif;
+}
+
+.hero h1 {
+  font-size: clamp(56px, 8vw, 125px);
+  line-height: 1;
+  letter-spacing: -.045em;
+}
+
+@media (max-width: 700px) {
+  .hero h1 { font-size: clamp(52px, 12vw, 82px); }
+}

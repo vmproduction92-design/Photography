@@ -13,6 +13,12 @@
 # testing
 /coverage
 
+# Local-only diagnostics and downloaded font archives
+/scripts/check-database.cjs
+/scripts/temp-*.cjs
+/scripts/test-*.cjs
+/public/fonts/*.zip
+
 # next.js
 /.next/
 /out/
@@ -32,6 +38,7 @@ yarn-error.log*
 
 # env files (can opt-in for committing if needed)
 .env*
+!.env.example
 
 # vercel
 .vercel
